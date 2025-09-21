@@ -1,0 +1,408 @@
+[2024-03-08 14:49:22.798] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:22.799] [INFO   ] GET / HTTP/1.1
+Host: 192.168.43.6:9000
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Linux; Ubuntu 14.04) AppleWebKit/537.36 Chromium/35.0.1870.2 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Encoding: gzip, deflate
+Accept-Language: AceptarIdioma
+Cookie: sb-closed=true
+
+
+
+
+[2024-03-08 14:49:22.799] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:49:22.799] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:49:22 GMT
+Server: web.davalf3055.org
+Content-Length: 467
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: html
+Set-Cookie: cookie_counter_3055=0
+
+
+[2024-03-08 14:49:22.822] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:22.823] [INFO   ] GET /logo-um.jpg HTTP/1.1
+Host: 192.168.43.6:9000
+Connection: keep-alive
+User-Agent: Mozilla/5.0 (Linux; Ubuntu 14.04) AppleWebKit/537.36 Chromium/35.0.1870.2 Safari/537.36
+Accept: image/webp,image/*,*/*;q=0.8
+Referer: http://192.168.43.6:9000/
+Accept-Encoding: gzip, deflate
+Accept-Language: AceptarIdioma
+Cookie: sb-closed=true; cookie_counter_3055=0
+
+
+
+
+[2024-03-08 14:49:22.823] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:49:22.823] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:49:22 GMT
+Server: web.davalf3055.org
+Content-Length: 9558
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: jpg
+
+
+[2024-03-08 14:49:26.223] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:26.223] [INFO   ] GET / HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Cache-Control: max-age=0
+
+
+
+
+[2024-03-08 14:49:26.223] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:49:26.223] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:49:26 GMT
+Server: web.davalf3055.org
+Content-Length: 467
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: html
+Set-Cookie: cookie_counter_3055=0
+
+
+[2024-03-08 14:49:26.376] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:26.376] [INFO   ] GET /logo-um.jpg HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: image/webp,*/*
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Referer: http://192.168.43.6:9000/
+Cookie: cookie_counter_3055=0
+Cache-Control: max-age=0
+
+
+
+
+[2024-03-08 14:49:26.376] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:49:26.376] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:49:26 GMT
+Server: web.davalf3055.org
+Content-Length: 9558
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: jpg
+
+
+[2024-03-08 14:49:26.408] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:26.408] [INFO   ] GET /favicon.ico HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: image/webp,*/*
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Referer: http://192.168.43.6:9000/
+Cookie: cookie_counter_3055=0
+Cache-Control: max-age=0
+
+
+
+
+[2024-03-08 14:49:26.408] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:49:26.408] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:49:26 GMT
+Server: web.davalf3055.org
+Content-Length: 318
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: ico
+
+
+[2024-03-08 14:49:26.424] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:26.424] [INFO   ] 
+
+
+[2024-03-08 14:49:33.951] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:33.952] [INFO   ] 
+
+
+[2024-03-08 14:49:41.134] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:41.135] [INFO   ] GET / HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+
+
+
+
+[2024-03-08 14:49:41.135] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:49:41.135] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:49:41 GMT
+Server: web.davalf3055.org
+Content-Length: 467
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: html
+Set-Cookie: cookie_counter_3055=0
+
+
+[2024-03-08 14:49:41.399] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:41.399] [INFO   ] GET /logo-um.jpg HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: image/webp,*/*
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Referer: http://192.168.43.6:9000/
+Cookie: cookie_counter_3055=0
+
+
+
+
+[2024-03-08 14:49:41.399] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:49:41.399] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:49:41 GMT
+Server: web.davalf3055.org
+Content-Length: 9558
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: jpg
+
+
+[2024-03-08 14:49:41.421] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:41.421] [INFO   ] GET /favicon.ico HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: image/webp,*/*
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Referer: http://192.168.43.6:9000/
+Cookie: cookie_counter_3055=0
+
+
+
+
+[2024-03-08 14:49:41.421] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:49:41.421] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:49:41 GMT
+Server: web.davalf3055.org
+Content-Length: 318
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: ico
+
+
+[2024-03-08 14:49:41.436] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:49:41.436] [INFO   ] 
+
+
+[2024-03-08 14:50:13.877] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:50:13.877] [INFO   ] GET / HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+
+
+
+
+[2024-03-08 14:50:13.877] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:50:13.877] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:50:13 GMT
+Server: web.davalf3055.org
+Content-Length: 467
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: html
+Set-Cookie: cookie_counter_3055=0
+
+
+[2024-03-08 14:50:14.617] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:50:14.617] [INFO   ] GET /logo-um.jpg HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: image/webp,*/*
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Referer: http://192.168.43.6:9000/
+Cookie: cookie_counter_3055=0
+
+
+
+
+[2024-03-08 14:50:14.617] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:50:14.617] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:50:14 GMT
+Server: web.davalf3055.org
+Content-Length: 9558
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: jpg
+
+
+[2024-03-08 14:50:46.252] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:50:46.253] [INFO   ] POST /accion_form.html HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 20
+Origin: http://192.168.43.6:9000
+Connection: keep-alive
+Referer: http://192.168.43.6:9000/
+Cookie: cookie_counter_3055=0
+Upgrade-Insecure-Requests: 1
+
+email=franco%40um.es
+
+
+[2024-03-08 14:50:46.253] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:50:46.253] [INFO   ] HTTP/1.1 200 OK
+Date: Fri, 08 Mar 2024 13:50:46 GMT
+Server: web.davalf3055.org
+Content-Length: 130
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: html
+
+
+[2024-03-08 14:50:55.804] [INFO   ] 
+----------------------
+Solicitud enviada cliente
+--------------------------
+
+[2024-03-08 14:50:55.805] [INFO   ] POST /accion_form.html HTTP/1.1
+Host: 192.168.43.6:9000
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: es-ES,es;q=0.8,en-US;q=0.5,en;q=0.3
+Accept-Encoding: gzip, deflate
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 19
+Origin: http://192.168.43.6:9000
+Connection: keep-alive
+Referer: http://192.168.43.6:9000/
+Cookie: cookie_counter_3055=0
+Upgrade-Insecure-Requests: 1
+
+email=franco%40m.es
+
+
+[2024-03-08 14:50:55.805] [INFO   ] 
+-------------------
+Cabecera enviada servidor
+---------------------------
+
+[2024-03-08 14:50:55.805] [INFO   ] HTTP/1.1 400 BAD REQUEST
+Date: Fri, 08 Mar 2024 13:50:55 GMT
+Server: web.davalf3055.org
+Content-Length: 120
+Keep-Alive: timeout=23, max=23Connection: Keep-Alive
+Content-Type: html
+
+
